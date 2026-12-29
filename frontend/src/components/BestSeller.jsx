@@ -17,7 +17,7 @@ const BestSeller = () => {
        <div className='text-center text-3xl py-8'>
            <Title text1= {'BEST'} text2= {'SELLERS'}/>
            <p className='w-3/4 m-auto text-xs sm:text-sm md:text-base text-gray-600'>
-             Lorem Ipsum is simply dummy text of the the printing and typesetting industry.
+             Discover the styles our customers love, chosen for comfort, quality, and everyday wear.
            </p>
        </div>
         <div className='grid grid-cols-2 sm:grid-col-3 md:grid-cols-4 lg:grid-cols-4 gap-4 gap-y-6'>
